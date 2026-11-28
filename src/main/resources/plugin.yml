@@ -1,0 +1,15 @@
+name: PlayerSize
+main: local.size.PlayerSizePlugin
+version: 1.0.1
+api-version: '1.20'
+author: DSH
+description: 玩家自身体型调节（0.1-10）
+commands:
+  size:
+    description: 调节自身体型大小
+    usage: /size [0.1-10|reset]
+    aliases: [bodysize]
+permissions:
+  playersize.use:
+    description: 允许调节自身体型
+    default: true

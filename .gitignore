@@ -1,0 +1,11 @@
+target/
+build/
+out/
+*.jar
+!*/gradle/wrapper/gradle-wrapper.jar
+.idea/
+*.iml
+*.class
+.DS_Store
+*.bak
+*.bak-*
